@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100d16">
+  <meta name="description" content="РЕАЛЬНОЕ — маленький архив обычной жизни Ромы и Евы.">
+  <title>РЕАЛЬНОЕ — Рома × Ева</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="РЕАЛЬНОЕ — главная"><span>Р</span>ЕАЛЬНО<span>Е</span><i>®</i></a>
+    <nav class="nav" id="main-nav">
+      <a class="active" href="#feed">лента</a><a href="#about">о нас</a><a href="#music">музыка</a><a href="#notes">заметки</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    <a class="tiny-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer">instagram ↗</a>
+  </header>
+
+  <main>
+    <section class="intro" id="about">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="live-dot"></span> личный архив · с 2026</p>
+        <h1>Не сказка.<br><em>Просто</em> наша жизнь<span class="pink">.</span></h1>
+        <p class="lead">Обычные дни, случайные кадры, любимые места и моменты, которые не пытались сделать идеальными.</p>
+        <div class="intro-actions"><a class="pill" href="#feed">смотреть моменты <span>↓</span></a><span class="micro">РОМА + ЕВА / 2 ЧЕЛОВЕКА / 1 АРХИВ</span></div>
+      </div>
+      <div class="intro-art" aria-label="Декоративная пиксельная композиция">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="pixel-heart">♥</div>
+        <span class="spark s1">✳</span><span class="spark s2">✧</span>
+        <div class="art-caption">a little<br>bit of us<span> / 001</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Наш принцип"><div>НЕ ИДЕАЛЬНО <b>✳</b> ЗАТО ПО-НАСТОЯЩЕМУ <b>✳</b> НЕ ИДЕАЛЬНО <b>✳</b> ЗАТО ПО-НАСТОЯЩЕМУ <b>✳</b></div></section>
+
+    <section class="feed-section" id="feed">
+      <div class="section-head">
+        <div><p class="eyebrow">01 / визуальный дневник</p><h2>Сохранённые <span>моменты.</span></h2></div>
+        <div class="filters" role="group" aria-label="Фильтр фотографий">
+          <button class="filter active" data-filter="all">всё</button>
+          <button class="filter" data-filter="days">будни</button>
+          <button class="filter" data-filter="places">места</button>
+          <button class="filter" data-filter="details">детали</button>
+        </div>
+      </div>
+      <div class="masonry" id="gallery">
+        <button class="pin pin-tall" data-category="days" data-title="Медленное утро" data-note="Когда никуда не нужно торопиться." data-image="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1000"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900" alt="Цветы в мягком утреннем свете"><span class="pin-tag">БУДНИ / 001</span><span class="pin-caption">медленное утро</span></button>
+        <button class="pin" data-category="places" data-title="Город после шести" data-note="Знакомые улицы в немного другом свете." data-image="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1000"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900" alt="Городской вечер"><span class="pin-tag">МЕСТА / 002</span><span class="pin-caption">город после шести</span></button>
+        <button class="pin pin-tall" data-category="details" data-title="Маленькие вещи" data-note="Из таких мелочей и складывается день." data-image="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1000"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=900" alt="Кофе на столе"><span class="pin-tag">ДЕТАЛИ / 003</span><span class="pin-caption">маленькие вещи</span></button>
+        <button class="pin" data-category="days" data-title="Без повода" data-note="Не каждый хороший день должен быть особенным." data-image="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=1000"><img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=900" alt="Друзья проводят время вместе"><span class="pin-tag">БУДНИ / 004</span><span class="pin-caption">без повода</span></button>
+        <button class="pin" data-category="places" data-title="По дороге домой" data-note="Иногда сам путь — уже хороший момент." data-image="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1000"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=900" alt="Городские здания"><span class="pin-tag">МЕСТА / 005</span><span class="pin-caption">по дороге домой</span></button>
+        <button class="pin" data-category="details" data-title="Цветы просто так" data-note="Не праздник. Просто захотелось." data-image="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=1000"><img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=900" alt="Букет цветов"><span class="pin-tag">ДЕТАЛИ / 006</span><span class="pin-caption">цветы просто так</span></button>
+      </div>
+      <p class="feed-foot">ЭТО НЕ ПОДБОРКА ИДЕАЛЬНЫХ ДНЕЙ. ЭТО НАШИ ДНИ. <span>♥</span></p>
+    </section>
+
+
+    <section class="music-section" id="music">
+      <div class="music-heading">
+        <div>
+          <p class="eyebrow">03 / our soundtrack</p>
+          <h2>Музыка <span>наших дней.</span></h2>
+          <p class="music-subtitle">Место для песен, которые однажды станут частью этого архива.</p>
+        </div>
+        <div class="music-stamp">R <b>×</b> E<br><small>PLAYLIST Nº 01</small></div>
+      </div>
+
+      <div class="player-shell">
+        <div class="player-topline"><span><i class="equalizer-dot"></i> NOW PLAYING</span><span class="player-status" id="player-status">ПЛЕЙЛИСТ ПОКА ПУСТ</span></div>
+        <div class="player-main">
+          <div class="album-art" id="album-art">
+            <div class="album-orbit"></div><div class="album-heart">♡</div>
+            <span class="album-kicker">ROMA × EVA</span><span class="album-title">our<br>little<br>dynasty<span>.</span></span>
+            <span class="album-index">SIDE A — 001</span>
+          </div>
+          <div class="track-info">
+            <p class="eyebrow">ПЕРВАЯ ГЛАВА / DEMO</p>
+            <h3 id="track-title">Династия</h3>
+            <p class="track-artist">Рома × Ева <span>♡</span></p>
+            <div class="track-badges"><span>ORIGINAL</span><span>SOON</span><span>NO AUDIO</span></div>
+            <p class="track-description">Это пока только обложка и место для будущего трека. Добавим аудио, когда вы будете готовы.</p>
+
+            <div class="progress-wrap">
+              <div class="progress-track" id="progress-track" role="slider" aria-label="Позиция воспроизведения" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                <div class="progress-fill" id="progress-fill"></div><span class="progress-knob" id="progress-knob"></span>
+              </div>
+              <div class="time-row"><span id="current-time">00:00</span><span id="duration">--:--</span></div>
+            </div>
+
+            <div class="player-controls">
+              <button class="control-btn secondary" id="shuffle-btn" aria-label="Перемешать" title="Перемешать">⤨</button>
+              <button class="control-btn" id="prev-btn" aria-label="Предыдущий трек" title="Предыдущий">|◀</button>
+              <button class="play-btn" id="play-btn" aria-label="Воспроизвести" title="Воспроизвести"><span id="play-symbol">▶</span></button>
+              <button class="control-btn" id="next-btn" aria-label="Следующий трек" title="Следующий">▶|</button>
+              <button class="control-btn secondary" id="repeat-btn" aria-label="Повтор" title="Повтор">↻</button>
+            </div>
+            <div class="volume-row"><span>VOL</span><input id="volume-control" type="range" min="0" max="100" value="65" aria-label="Громкость"><span id="volume-value">65%</span></div>
+            <div class="player-message" id="player-message" aria-live="polite">Нажми play — пока это интерактивный макет без аудио.</div>
+          </div>
+        </div>
+        <div class="playlist">
+          <div class="playlist-head"><span>QUEUE / 01</span><span>ТРЕКИ ПОЯВЯТСЯ ПОЗЖЕ</span></div>
+          <button class="playlist-item active-track" id="track-dynasty" type="button">
+            <span class="track-number">01</span><span class="mini-cover">♡</span>
+            <span class="playlist-meta"><b>Династия</b><small>Рома × Ева · оригинальный трек</small></span>
+            <span class="track-length">SOON</span><span class="track-more">•••</span>
+          </button>
+          <div class="playlist-empty"><span>✳</span> здесь будет ваша музыка</div>
+        </div>
+      </div>
+
+      <div class="lyrics-card">
+        <div class="lyrics-top"><span class="pixel-label">LYRICS / 001</span><button id="lyrics-toggle" class="lyrics-toggle" aria-expanded="false">открыть текст <span>＋</span></button></div>
+        <div class="lyrics-preview"><h3>Династия</h3><p>Не про короны и троны —<br>про наш маленький мир за окном.</p></div>
+        <div class="lyrics-full" id="lyrics-full" hidden>
+          <p class="lyric-label">[Куплет 1]</p>
+          <p>Город гасит окна, мы идём домой,<br>В кармане пара мелочей и вечер непростой.<br>Ты смеёшься тихо — дождь стучит в стекло,<br>И всё, что было сложным, будто далеко.</p>
+          <p class="lyric-label">[Предприпев]</p>
+          <p>Пусть не каждый кадр красив,<br>Пусть не каждый день мотив.<br>Мы не прячем серый цвет —<br>В нём тоже есть наш свет.</p>
+          <p class="lyric-label">[Припев]</p>
+          <p>Это наша династия — без корон и громких слов,<br>Из случайных фотографий, поздних встреч и общих снов.<br>Не идеальная история, не кино напоказ,<br>Просто ты, и просто я, и этот мир вокруг нас.</p>
+          <p class="lyric-label">[Куплет 2]</p>
+          <p>Кофе остывает, плейлист на повторе,<br>Мы опять свернули не на той дороге.<br>Вспомним этот вечер через много лет:<br>Ничего особенного — и в этом весь секрет.</p>
+          <p class="lyric-label">[Бридж]</p>
+          <p>Если завтра будет пасмурно —<br>Сохраним сегодняшний свет.<br>Нам не нужно быть легендою,<br>Чтобы помнить этот момент.</p>
+          <p class="lyric-label">[Припев]</p>
+          <p>Это наша династия — без корон и громких слов,<br>Из случайных фотографий, поздних встреч и общих снов.<br>Не идеальная история, не кино напоказ,<br>Просто ты, и просто я, и этот мир вокруг нас.</p>
+          <p class="lyric-end">Р × Е · DEMO LYRICS ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="note-section" id="notes">
+      <div class="note-number">04 / коротко о главном</div>
+      <div class="note-card"><span class="pixel-label">OUR LITTLE RULE</span><p>Не нужно каждый день превращать в воспоминание. Иногда достаточно просто <i>быть в нём.</i></p><div class="note-sign">Рома <b>×</b> Ева <span>♡</span></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span>Р</span>ЕАЛЬНО<span>Е</span></a><p>сделано из обычных дней и любви к деталям</p><span class="footer-year">© ROMA & EVA — 2026</span></footer>
+
+  <nav class="mobile-dock" aria-label="Быстрая навигация">
+    <a class="dock-link selected" href="#" aria-label="Главная"><span class="dock-icon">⌂</span><small>домой</small></a>
+    <a class="dock-link" href="#feed" aria-label="Лента"><span class="dock-icon">▦</span><small>лента</small></a>
+    <a class="dock-link" href="#music" aria-label="Музыка"><span class="dock-icon">♫</span><small>музыка</small></a>
+    <a class="dock-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><span class="dock-icon">↗</span><small>instagram</small></a>
+  </nav>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <button class="modal-close" aria-label="Закрыть">×</button>
+    <div class="modal-inner"><img id="modal-image" alt=""><div><p class="eyebrow">ИЗ НАШЕГО АРХИВА</p><h3 id="modal-title"></h3><p id="modal-note"></p><span class="modal-mark">Р × Е</span></div></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
